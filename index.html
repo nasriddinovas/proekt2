@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markaz</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>O'quv Markazi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="menu">
+        <a href="#kurslar">Kurslar</a>
+        <a href="#oqituvchilar">O'qituvchilar</a>
+        <a href="#royxat">Ro'yxatdan o'tish</a>
+    </nav>
+
+    <section id="kurslar">
+        <h2>Kurslar jadvali</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Kurs nomi</th>
+                    <th>Davomiyligi</th>
+                    <th>Narxi</th>
+                    <th>Boshlanish sanasi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Frontend Dasturlash</td>
+                    <td>6 oy</td>
+                    <td>1 200 000 so'm</td>
+                    <td>15-Sentabr</td>
+                </tr>
+                <tr>
+                    <td>Backend Dasturlash</td>
+                    <td>6 oy</td>
+                    <td>1 400 000 so'm</td>
+                    <td>20-Sentabr</td>
+                </tr>
+                <tr>
+                    <td>Ingliz tili</td>
+                    <td>4 oy</td>
+                    <td>800 000 so'm</td>
+                    <td>1-Oktabr</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="oqituvchilar">
+        <h2>Bizning o'qituvchilar</h2>
+        <div class="teachers-container">
+            <div class="card">
+                <h3>Anvar Rahimov</h3>
+                <p>Frontend Dasturchi</p>
+            </div>
+            <div class="card">
+                <h3>Malika Karimova</h3>
+                <p>Backend Dasturchi</p>
+            </div>
+            <div class="card">
+                <h3>Jasurbek Toshmatov</h3>
+                <p>Ingliz tili ustozi</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="royxat">
+        <h2>Ro'yxatdan o'tish</h2>
+        <form>
+            <div class="form-group">
+                <label for="ism">Ism:</label>
+                <input type="text" id="ism" required>
+            </div>
+            <div class="form-group">
+                <label for="telefon">Telefon:</label>
+                <input type="tel" id="telefon" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="form-group">
+                <label for="kurs">Kurs:</label>
+                <select id="kurs">
+                    <option value="frontend">Frontend Dasturlash</option>
+                    <option value="backend">Backend Dasturlash</option>
+                    <option value="english">Ingliz tili</option>
+                </select>
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="shartlar" required>
+                <label for="shartlar">Shartlarga roziman</label>
+            </div>
+            <button type="submit">Yuborish</button>
+        </form>
+    </section>
+
+</body>
+</html>
+</body>
+</html>
